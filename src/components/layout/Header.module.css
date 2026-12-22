@@ -37,3 +37,16 @@
 .link:hover {
     color: var(--color-accent);
 }
+
+@media (max-width: 480px) {
+    .nav {
+        flex-wrap: nowrap;
+        gap: var(--space-3, 0.75rem);
+        overflow-x: auto;
+    }
+
+    .navLink {
+        font-size: 0.85rem;
+        white-space: nowrap;
+    }
+}

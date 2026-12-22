@@ -5,7 +5,10 @@ export default function Hero({ profile }) {
         <section className={styles.hero}>
             <div className={styles.inner}>
                 <div>
-                    <p className={styles.eyebrow}>{profile.location} · Bilingual English/Spanish</p>
+                    <p className={styles.eyebrow}>
+                        <span>{profile.location} ·</span>
+                        <span className={styles.eyebrowSecond}> Bilingual English/Spanish</span>
+                    </p>
                     <h1 className={styles.name}>{profile.name}</h1>
                     <p className={styles.headline}>{profile.headline}</p>
                     <p className={styles.subheadline}>{profile.subheadline}</p>
