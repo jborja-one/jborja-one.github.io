@@ -1,0 +1,100 @@
+.hero {
+    padding: var(--space-16, 4rem) 0 var(--space-12, 3rem);
+    background: var(--color-surface, #f8fafc);
+    border-bottom: 1px solid var(--color-border, #e2e8f0);
+}
+
+.inner {
+    max-width: var(--max-width, 1100px);
+    margin: 0 auto;
+    padding: 0 var(--space-6, 1.5rem);
+}
+
+.eyebrow {
+    margin: 0 0 var(--space-3, 0.75rem);
+    color: var(--color-accent, #2563eb);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.name {
+    margin: 0;
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    line-height: 1.05;
+    color: var(--color-text, #0f172a);
+}
+
+.headline {
+    margin: var(--space-3, 0.75rem) 0 0;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    font-weight: 600;
+    color: var(--color-accent, #2563eb);
+}
+
+.subheadline {
+    margin: var(--space-4, 1rem) 0 0;
+    max-width: 42rem;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: var(--color-muted, #64748b);
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3, 0.75rem);
+    margin-top: var(--space-8, 2rem);
+}
+
+.primaryButton,
+.secondaryButton {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--radius, 12px);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.primaryButton {
+    background: var(--color-accent, #2563eb);
+    color: #ffffff;
+}
+
+.primaryButton:hover {
+    background: var(--color-accent-dark, #1d4ed8);
+}
+
+.secondaryButton {
+    border: 1px solid var(--color-border, #e2e8f0);
+    color: var(--color-text, #0f172a);
+    background: #ffffff;
+}
+
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-8, 2rem);
+    margin: var(--space-12, 3rem) 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.statValue {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text, #0f172a);
+}
+
+.statLabel {
+    color: var(--color-muted, #64748b);
+    font-size: 0.9rem;
+}
