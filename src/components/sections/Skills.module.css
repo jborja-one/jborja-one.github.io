@@ -7,15 +7,16 @@
     display: grid;
     grid-template-columns: minmax(200px, 1fr) 2fr;
     column-gap: var(--space-8, 2rem);
-    padding: var(--space-6, 1.5rem) 0;
+    padding: var(--space-6, 1.5rem) var(--space-4, 1rem);
+    margin: 0 calc(-1 * var(--space-4, 1rem));
     border-bottom: 1px solid var(--color-border, #e2e8f0);
     align-items: start;
     transition: background-color 0.2s ease;
-    border-radius: var(--radius, 12px);
 }
 
 .card:hover {
     background-color: var(--color-surface, #f8fafc);
+    border-radius: var(--radius, 12px);
 }
 
 .card:first-child {
