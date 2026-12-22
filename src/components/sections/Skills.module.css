@@ -1,0 +1,35 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: var(--space-6, 1.5rem);
+}
+
+.card {
+    border: 1px solid var(--color-border, #e2e8f0);
+    border-radius: var(--radius, 12px);
+    padding: var(--space-6, 1.5rem);
+    background: #ffffff;
+}
+
+.cardTitle {
+    margin: 0 0 var(--space-4, 1rem);
+    font-size: 1.1rem;
+    color: var(--color-accent, #2563eb);
+}
+
+.list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2, 0.5rem);
+}
+
+.pill {
+    border: 1px solid var(--color-border, #e2e8f0);
+    border-radius: 999px;
+    padding: 0.3rem 0.8rem;
+    font-size: 0.9rem;
+    background: var(--color-surface, #f8fafc);
+}
