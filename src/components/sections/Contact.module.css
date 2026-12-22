@@ -1,0 +1,73 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-8, 2rem);
+}
+
+.lead {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-top: 0;
+}
+
+.links {
+    list-style: none;
+    margin: var(--space-6, 1.5rem) 0 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-2, 0.5rem);
+    font-weight: 600;
+}
+
+.links a {
+    color: var(--color-accent, #2563eb);
+    text-decoration: none;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+.form {
+    display: grid;
+    gap: var(--space-4, 1rem);
+}
+
+.label {
+    display: grid;
+    gap: var(--space-2, 0.5rem);
+    font-weight: 600;
+}
+
+.input {
+    font: inherit;
+    padding: 0.7rem 0.9rem;
+    border: 1px solid var(--color-border, #e2e8f0);
+    border-radius: var(--radius, 12px);
+    background: #ffffff;
+}
+
+.input:focus {
+    outline: 2px solid var(--color-accent, #2563eb);
+    outline-offset: 1px;
+}
+
+.button {
+    font: inherit;
+    font-weight: 600;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: var(--radius, 12px);
+    background: var(--color-accent, #2563eb);
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: var(--color-accent-dark, #1d4ed8);
+}
+
+.sent {
+    margin: 0;
+    color: var(--color-muted, #64748b);
+}

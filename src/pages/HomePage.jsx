@@ -6,6 +6,7 @@ import About from "../components/sections/About"
 import Experience from "../components/sections/Experience"
 import Skills from "../components/sections/Skills"
 import Projects from "../components/sections/Projects"
+import Contact from "../components/sections/Contact"
 import { projects } from "../data/projects"
 import { skillGroups } from "../data/skills"
 import { experience } from "../data/experience"
@@ -21,7 +22,7 @@ function HomePage() {
                 <Experience experience={experience} />
                 <Skills skillGroups={skillGroups} />
                 <Projects projects={projects} />
-                <Section id="contact" title="Contact" subtitle="Coming in Lesson 4" />
+                <Contact profile={profile} />
             </main>
             <Footer />
         </>
