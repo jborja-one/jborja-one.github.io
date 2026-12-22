@@ -1,0 +1,10 @@
+.grid {
+    display: grid;
+    gap: var(--space-4, 1rem);
+    max-width: 48rem;
+}
+
+.lead {
+    font-size: 1.15rem;
+    line-height: 1.6;
+}

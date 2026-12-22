@@ -1,0 +1,49 @@
+.timeline {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-8, 2rem);
+}
+
+.item {
+    border-left: 3px solid var(--color-accent, #2563eb);
+    padding-left: var(--space-6, 1.5rem);
+}
+
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--space-2, 0.5rem);
+    align-items: baseline;
+}
+
+.role {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.period {
+    color: var(--color-muted, #64748b);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.company {
+    margin: var(--space-1, 0.25rem) 0 0;
+    color: var(--color-accent, #2563eb);
+    font-weight: 600;
+}
+
+.summary {
+    margin: var(--space-2, 0.5rem) 0 0;
+    line-height: 1.6;
+    color: var(--color-muted, #64748b);
+}
+
+.highlights {
+    margin: var(--space-3, 0.75rem) 0 0;
+    padding-left: 1.2rem;
+    line-height: 1.6;
+}
